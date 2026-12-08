@@ -1,4 +1,5 @@
-# Kottrav.ai
+#parisu
+
 AI-powered sustainable corporate gifting MVP (React + Vite + Tailwind, Express, MongoDB, Gemini).
 
 ## Run
